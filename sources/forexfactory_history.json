@@ -8,7 +8,7 @@
     "DO NOT hand-edit -- overwritten on every run.",
     "LOOKBACK_DAYS = 30"
   ],
-  "last_updated": "2026-11-30T07:23:32.844218+00:00",
+  "last_updated": "2026-11-30T21:00:14.289233+00:00",
   "lookback_days": 30,
   "events": [
     {
@@ -942,6 +942,16 @@
       "note": ""
     },
     {
+      "title": "Spanish Parliamentary Election",
+      "country": "EUR",
+      "date": "2026-11-29T11:15:00+00:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "source": "https://www.forexfactory.com/calendar",
+      "note": ""
+    },
+    {
       "title": "BOJ Gov Ueda Speaks",
       "country": "JPY",
       "date": "2026-11-30T01:05:00+00:00",
@@ -1016,7 +1026,7 @@
       "country": "USD",
       "date": "2026-12-01T15:00:00+00:00",
       "impact": "Medium",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "previous": "55.5",
       "source": "https://www.forexfactory.com/calendar",
       "note": ""
@@ -1026,7 +1036,7 @@
       "country": "USD",
       "date": "2026-12-01T15:00:00+00:00",
       "impact": "Medium",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "previous": "7.52M",
       "source": "https://www.forexfactory.com/calendar",
       "note": ""
@@ -1076,7 +1086,7 @@
       "country": "CAD",
       "date": "2026-12-04T13:30:00+00:00",
       "impact": "High",
-      "forecast": "20.3K",
+      "forecast": "19.2K",
       "previous": "-4.7K",
       "source": "https://www.forexfactory.com/calendar",
       "note": ""
@@ -1106,7 +1116,7 @@
       "country": "USD",
       "date": "2026-12-04T13:30:00+00:00",
       "impact": "High",
-      "forecast": "92K",
+      "forecast": "94K",
       "previous": "165K",
       "source": "https://www.forexfactory.com/calendar",
       "note": ""
@@ -1126,7 +1136,7 @@
       "country": "USD",
       "date": "2026-12-04T15:00:00+00:00",
       "impact": "Medium",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "previous": "51.0",
       "source": "https://www.forexfactory.com/calendar",
       "note": ""
