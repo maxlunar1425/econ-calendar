@@ -13,9 +13,9 @@
     "fall back to their last-known-good data (marked STALE in the note)",
     "rather than disappearing -- check scraper_errors below for failures.",
     "",
-    "Last generated: 2026-11-30"
+    "Last generated: 2026-12-07"
   ],
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-07",
   "sources": {
     "USD_FOMC": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "EUR_ECB": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
@@ -30,6 +30,8 @@
     "FOMC 2027: FAILED to scrape -- Could not find '2027 FOMC Meetings' heading on page",
     "BOE 2026: FAILED to scrape -- Could not find '2026 confirmed/provisional dates' heading",
     "BOE 2027: FAILED to scrape -- Could not find '2027 confirmed/provisional dates' heading",
+    "BOC 2026: FAILED to scrape -- HTTP Error 403: Forbidden",
+    "BOC 2027: FAILED to scrape -- HTTP Error 403: Forbidden",
     "BOJ 2026: FAILED to scrape -- Could not find '## 2026' heading on page",
     "BOJ 2027: FAILED to scrape -- Could not find '## 2027' heading on page"
   ],
