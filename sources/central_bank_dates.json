@@ -13,9 +13,9 @@
     "fall back to their last-known-good data (marked STALE in the note)",
     "rather than disappearing -- check scraper_errors below for failures.",
     "",
-    "Last generated: 2026-12-07"
+    "Last generated: 2026-12-14"
   ],
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-14",
   "sources": {
     "USD_FOMC": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "EUR_ECB": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
@@ -70,13 +70,6 @@
       "date": "2026-12-09",
       "time_utc": "19:00",
       "note": "Rate decision; includes Summary of Economic Projections"
-    },
-    {
-      "bank": "SNB",
-      "country": "CHF",
-      "date": "2026-12-10",
-      "time_utc": "08:30",
-      "note": "Rate decision (09:30 local Swiss time, CET/CEST approximation applied)"
     },
     {
       "bank": "ECB",
