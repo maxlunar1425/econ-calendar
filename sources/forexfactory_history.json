@@ -8,19 +8,9 @@
     "DO NOT hand-edit -- overwritten on every run.",
     "LOOKBACK_DAYS = 30"
   ],
-  "last_updated": "2026-12-17T20:24:52.045123+00:00",
+  "last_updated": "2026-12-18T04:45:57.688976+00:00",
   "lookback_days": 30,
   "events": [
-    {
-      "title": "Wage Price Index q/q",
-      "country": "AUD",
-      "date": "2026-11-18T00:30:00+00:00",
-      "impact": "Medium",
-      "forecast": "1.0%",
-      "previous": "0.8%",
-      "source": "https://www.forexfactory.com/calendar",
-      "note": ""
-    },
     {
       "title": "CPI y/y",
       "country": "GBP",
@@ -1094,7 +1084,7 @@
     {
       "title": "BOJ Policy Rate",
       "country": "JPY",
-      "date": "2026-12-18T03:30:00+00:00",
+      "date": "2026-12-18T02:53:00+00:00",
       "impact": "High",
       "forecast": "<1.50%",
       "previous": "<1.25%",
@@ -1104,7 +1094,7 @@
     {
       "title": "Monetary Policy Statement",
       "country": "JPY",
-      "date": "2026-12-18T03:30:00+00:00",
+      "date": "2026-12-18T02:53:00+00:00",
       "impact": "High",
       "forecast": "",
       "previous": "",
