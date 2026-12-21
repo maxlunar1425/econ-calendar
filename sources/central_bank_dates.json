@@ -13,9 +13,9 @@
     "fall back to their last-known-good data (marked STALE in the note)",
     "rather than disappearing -- check scraper_errors below for failures.",
     "",
-    "Last generated: 2026-12-14"
+    "Last generated: 2026-12-21"
   ],
-  "last_verified": "2026-12-14",
+  "last_verified": "2026-12-21",
   "sources": {
     "USD_FOMC": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "EUR_ECB": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
@@ -39,20 +39,6 @@
     {
       "bank": "FOMC",
       "country": "USD",
-      "date": "2026-09-16",
-      "time_utc": "18:00",
-      "note": "Rate decision; includes Summary of Economic Projections"
-    },
-    {
-      "bank": "BOE",
-      "country": "GBP",
-      "date": "2026-09-17",
-      "time_utc": "11:00",
-      "note": "Rate decision"
-    },
-    {
-      "bank": "FOMC",
-      "country": "USD",
       "date": "2026-10-28",
       "time_utc": "18:00",
       "note": "Rate decision (2nd day of 2-day meeting)"
@@ -70,13 +56,6 @@
       "date": "2026-12-09",
       "time_utc": "19:00",
       "note": "Rate decision; includes Summary of Economic Projections"
-    },
-    {
-      "bank": "ECB",
-      "country": "EUR",
-      "date": "2026-12-17",
-      "time_utc": "12:15",
-      "note": "Rate decision; press conference follows"
     },
     {
       "bank": "BOE",
@@ -147,13 +126,6 @@
       "date": "2027-09-23",
       "time_utc": "08:30",
       "note": "Rate decision (09:30 local Swiss time, CET/CEST approximation applied)"
-    },
-    {
-      "bank": "ECB",
-      "country": "EUR",
-      "date": "2027-10-28",
-      "time_utc": "12:15",
-      "note": "Rate decision; press conference follows"
     },
     {
       "bank": "ECB",
